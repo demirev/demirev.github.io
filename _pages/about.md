@@ -7,4 +7,4 @@ redirect_from:
   - /about.html
 ---
 
-I am an economist working on how artificial intelligence changes work and science.
+I am an economist studying innovation and technology diffusion, with a focus on how artificial intelligence changes work, science and product markets.
