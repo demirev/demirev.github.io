@@ -56,6 +56,8 @@ layout: default
         {% if page.preprinturl %}{% assign pub_links = pub_links | append: ' | <a href="' | append: page.preprinturl | append: '">Preprint</a>' %}{% endif %}
         {% if page.slidesurl %}{% assign pub_links = pub_links | append: ' | <a href="' | append: page.slidesurl | append: '">Slides</a>' %}{% endif %}
         {% if page.codeurl %}{% assign pub_links = pub_links | append: ' | <a href="' | append: page.codeurl | append: '">Code</a>' %}{% endif %}
+        {% if page.modelurl %}{% assign pub_links = pub_links | append: ' | <a href="' | append: page.modelurl | append: '">Model</a>' %}{% endif %}
+        {% if page.dataurl %}{% assign pub_links = pub_links | append: ' | <a href="' | append: page.dataurl | append: '">Data</a>' %}{% endif %}
         {% if page.dashboardurl %}{% assign pub_links = pub_links | append: ' | <a href="' | append: page.dashboardurl | append: '">Dashboard</a>' %}{% endif %}
         {% if page.blogurl %}{% assign pub_links = pub_links | append: ' | <a href="' | append: page.blogurl | append: '">Blog</a>' %}{% endif %}
         {% if page.bibtexurl %}{% assign pub_links = pub_links | append: ' | <a href="' | append: page.bibtexurl | append: '">Bibtex</a>' %}{% endif %}

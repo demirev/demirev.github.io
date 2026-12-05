@@ -7,4 +7,4 @@ redirect_from:
   - /about.html
 ---
 
-This is a page I mostly use to host some random assorted writings about mini-projects or random thoughts I've had. Feel free to browse around. 
+I am an economist working on how artificial intelligence changes work and science.
